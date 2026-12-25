@@ -1,0 +1,9 @@
+JSON
+{
+  "manifest_version": 3,
+  "name": "AI Chrome Helper",
+  "version": "1.0",
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
